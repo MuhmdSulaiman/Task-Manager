@@ -1,9 +1,8 @@
 import axios from "axios";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
-// ⚠️ Change IP to your laptop’s IP running backend
 const API = axios.create({
-  baseURL: "http://192.168.1.34:5000/api",
+  baseURL: "https://task-manager-backend-k16f.onrender.com/api", // add /api here
 });
 
 API.interceptors.request.use(async (config) => {
